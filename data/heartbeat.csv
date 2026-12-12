@@ -2456,3 +2456,5 @@ run_at_utc,snapshot_label,sport,games,rows,error,quota_used,quota_remaining
 2026-12-11T20:48:54Z,close,WNBA,0,0,,158,342
 2026-12-12T07:31:41Z,morning,NHL,13,52,,164,336
 2026-12-12T07:31:41Z,morning,WNBA,0,0,,164,336
+2026-12-12T07:52:43Z,football,NFL,0,0,,164,336
+2026-12-12T07:52:43Z,football,CFB,49,180,,167,333
