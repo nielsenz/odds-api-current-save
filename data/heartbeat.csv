@@ -2836,3 +2836,5 @@ run_at_utc,snapshot_label,sport,games,rows,error,quota_used,quota_remaining
 2027-01-01T21:50:55Z,football,CFB,0,0,,17,483
 2027-01-02T03:30:04Z,close,NHL,0,0,,19,481
 2027-01-02T03:30:04Z,close,WNBA,0,0,,19,481
+2027-01-02T06:41:56Z,close,NHL,0,0,,21,479
+2027-01-02T06:41:56Z,close,WNBA,0,0,,21,479
